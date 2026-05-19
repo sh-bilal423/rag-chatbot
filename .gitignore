@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Environment
+.env
+
+# Data / Models (large files)
+data/chroma_db/
+data/vector_store.pkl
+data/documents/*.pdf
+
+# HuggingFace model cache
+~/.cache/huggingface/
+.cache/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db

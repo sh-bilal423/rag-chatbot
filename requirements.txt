@@ -1,0 +1,27 @@
+# ──────────────────────────────────────────────────────────────
+# TEYZIX CORE RAG Chatbot — Python Dependencies
+# Python 3.10+ required
+# ──────────────────────────────────────────────────────────────
+
+# UI
+streamlit>=1.35.0
+
+# Embeddings (HuggingFace / SentenceTransformers)
+sentence-transformers>=2.7.0
+torch>=2.0.0           # CPU version is fine; ~700 MB
+transformers>=4.40.0
+
+# Vector Stores — install at least one
+faiss-cpu>=1.8.0       # Recommended for 8 GB RAM machines
+chromadb>=0.5.0        # Optional alternative
+
+# PDF support — install at least one
+pdfplumber>=0.11.0     # Best text extraction quality
+PyPDF2>=3.0.0          # Lightweight fallback
+
+# HTTP client (LLM APIs)
+requests>=2.31.0
+
+# Utilities
+numpy>=1.26.0
+python-dotenv>=1.0.0   # Optional: load .env for API keys
